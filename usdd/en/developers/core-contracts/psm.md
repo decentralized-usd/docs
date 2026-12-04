@@ -7,7 +7,7 @@ Maintains USDD’s price peg by facilitating 1:1 swaps with other stablecoins (e
 ### Key Responsibilities
 
 * Reduces volatility during market imbalances.
-* Offers zero-slippage swaps with no fees.
+* Offers zero-slippage swaps, generally without service fees.
 
 ### Key Methods
 

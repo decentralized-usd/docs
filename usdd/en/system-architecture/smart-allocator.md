@@ -33,10 +33,14 @@ Smart Allocator is a yield-sharing initiative where capital from USDD’s cash r
 
 **3. Returns are redistributed to users**
 
-As the investments earn yield, the protocol redistributes net returns back to users, excluding a small portion kept as a risk reserve.
+As investments generate yield, the protocol prioritizes redistributing net returns to users, with only a small portion retained as a risk reserve.
 
 * Returns are regularly redistributed as staking rewards, allocated based on users’ contribution to the ecosystem.
-* The entire returns redistribution process is automated, on-chain, auditable, and fully transparent.
+* The process takes place on-chain and is fully transparent and auditable.
+
+**4. Ecosystem Surplus**
+
+After returns are redistributed to users, the remaining portion will be transferred to the USDD Treasury for ongoing protocol operations and growth empowerment. Funds left after these expenses contribute to the USDD ecosystem surplus. After repaying the subsidy provided by TRON DAO, USDD ecosystem revenue exceeding $10 million will be used for buybacks.
 
 Users can track each step of the [Smart Allocator](https://usdd.io/data/3/SA001-A) process and view various real-time metrics such as debt, invested amount, APY, etc.
 

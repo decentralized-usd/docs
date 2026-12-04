@@ -14,7 +14,8 @@ USDD 对外文档源码，通过 GitBook 发布到 [docs.usdd.io](https://docs.u
 - `usdd/en/.gitbook/assets/`：页面截图和审计附件；正文与附件共同构成发布内容。
 
 Vault 通过抵押品支持 USDD 债务，偿还债务后可提取抵押品；抵押率不足时可能进入清算与拍卖。
-PSM 提供稳定币兑换，sUSDD 收益体现在每份 sUSDD 可兑换的 USDD 数量中。
+[PSM](usdd/en/system-architecture/system-architecture.md) 兑换通常只需支付网络 Gas，部分资产或兑换方向可能收取服务费。sUSDD 收益体现在每份 sUSDD 可兑换的 USDD 数量中。
+[JUST DAO](usdd/en/governance/overview.md) 负责 USDD 治理。[Smart Allocator](usdd/en/system-architecture/smart-allocator.md) 优先向用户分配收益并留存风险准备金，剩余部分进入 USDD Treasury，用于运营与发展。
 具体支持网络、费率和限制见对应指南，不从历史文档推断当前业务规则。
 
 ## 维护与验证
