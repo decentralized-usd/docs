@@ -36,12 +36,12 @@ The PSM (Peg Stability Module) is designed to maintain the peg of stablecoins th
 The Peg Stability Module (PSM) plays a critical role in maintaining USDD’s 1:1 peg to the US dollar by facilitating and hence reducing arbitrage through seamless stablecoin conversions:
 
 * Zero-Slippage Swaps: Users can exchange USDD for other stablecoins, such as USDT, at a 1:1 ratio without incurring slippage.
-* Gas-Only Transactions: The PSM allows for seamless swaps with no service fees, requiring users to pay only the gas fees. This approach fosters user trust and enhances liquidity.
+* Transaction Fees: Seamless swaps via the PSM generally incur only network gas fees. However, service fees may be charged for certain assets or swap directions to help manage risks from asset price volatility and maintain USDD’s stability. Actual service fees for each transaction will be displayed on the corresponding page for you to confirm the fees and the estimated amount you’ll receive before proceeding.
 * Demand-Supply Balancing: By offering stablecoin swaps, the PSM mitigates price volatility during periods of heightened market activity.
 
 ## Governance and Risk Management
 
-USDD leverages a decentralized governance framework to ensure adaptive decision-making and effective risk mitigation. Further details will be shared soon—stay tuned!
+As part of the JUST ecosystem, USDD adopts a decentralized governance framework overseen by JUST DAO, the ecosystem’s central governing and development body. Its governance scope covers protocol parameter adjustments, capital allocation, and emergency responses, helping USDD adapt to changing conditions and manage risks. Further details will be published soon—stay tuned!
 
 ## Transparency and Auditing
 
