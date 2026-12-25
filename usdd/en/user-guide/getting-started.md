@@ -20,7 +20,9 @@ The Vault system allows you to manage your collateral and mint USDD securely and
 The USDD PSM enables seamless, zero-fee conversions between USDD and other stablecoins like USDT. This feature plays a critical role in maintaining USDD's 1:1 peg to the US dollar, ensuring stability in all market conditions.
 
 * Convert USDD to USDT or vice versa instantly without slippage.
-* A user-friendly way to maintain liquidity and hedge against market volatility.
+* A user-friendly way to maintain liquidity and hedge against market volatility.\
+  \
+  Network transaction fees may apply. Service fees may also apply to certain assets or swap directions. Check the applicable service fee and estimated amount you’ll receive on the swap page before confirming.
 
 ### Migrate
 

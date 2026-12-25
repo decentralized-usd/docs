@@ -10,7 +10,7 @@ Please note: GasFree simplifies network payments by allowing you to pay fees dir
 
 ## 1. Prerequisites
 
-Before you begin, ensure you have:
+Before sending USDD via GasFree, ensure you have:
 
 * A supported wallet: Install or update TronLink, Guarda, Klever Wallet, or eDir to the latest version.
 * A funded GasFree account: Ensure your GasFree wallet holds enough USDD to cover the transfer amount plus all applicable fees (activation and transaction fees).

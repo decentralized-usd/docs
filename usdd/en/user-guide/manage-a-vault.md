@@ -43,15 +43,13 @@ If your Vault is well-collateralized and not at risk of liquidation, you may wit
 
 **Risk Management Tips:**
 
-*   Always maintain a healthy **Collateralization Ratio (CR)** above the **Min. Collateral Ratio (MCR)** to avoid liquidation. Your position falls into one of four categories:
+* Maintain a Collateralization Ratio (CR) above the Min. Collateral Ratio (MCR), with a buffer for market fluctuations. The Vault risk indicator uses the following labels:
 
-    * **Conservative:** Your CR is well above the MCR, providing a strong safety buffer.
-    * **Moderate**: Your CR is above the MCR, but the buffer is smaller—monitor your position closely.
-    * **Aggressive:** Your CR is near the MCR, putting your Vault at high risk of liquidation. Take immediate action to top up your collateral or reduce your debt.
-    * **Liquidation**: Your CR has fallen below the MCR, and your Vault is being liquidated.
+  * **Low Risk:** A larger collateralization buffer and relatively lower liquidation risk.
+  * **Medium Risk:** A smaller buffer than the Low Risk range. Monitor your position closely.
+  * **High Risk:** Limited buffer above the liquidation threshold. Consider adding collateral or repaying USDD.
+  * **Liquidation:** The position is in the liquidation range and may be liquidated. This label does not mean that liquidation has already been executed.
 
-    To minimize risk, aim to stay within the Conservative or Moderate ranges, and avoid the Aggressive zone by actively managing your Vault.
-* Regularly review your Vault's status, especially during periods of market volatility.
-* Consider repaying USDD or adding more collateral if your Vault's ratio approaches the Min. Collateral Ratio.
+  Refer to the indicator and parameters for your selected Vault. These labels describe the Vault risk indicator; notification thresholds are explained separately in [Risk Alert](risk-alert.md).
 
 These management tools allow you to maintain flexibility while keeping your Vault secure and optimized for your financial goals.

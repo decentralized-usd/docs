@@ -65,27 +65,37 @@ Once binding is complete, you can return to the same page anytime to turn email 
 
 **Two Types of Risk Alerts**
 
-Risk levels are based on the difference between your Vault’s Collateral Ratio and its liquidation threshold, measured in **percentage points**: Δ = Collateral Ratio (%) − liquidation threshold (%). For ratios expressed as decimals, Δ = 100 × (collateral ratio − liquidation ratio).
+Risk alert thresholds are configured separately for each Vault type. They are not universally set at 5 and 10 percentage points above the minimum collateral ratio.
 
-For example, with a 120% liquidation threshold: 124.99% and 125.00% are High Risk; 125.01%, 129.99%, and 130.00% are Moderate Risk; 130.01% is outside both alert bands. At or below 120%, the liquidation threshold has been reached or breached. This example is illustrative; use the liquidation threshold configured for your Vault.
+**1. On-Page Alerts (Always Active)**
 
+On-page warnings help you monitor your Vault’s risk status without enabling email notifications. Check the risk information and parameters displayed for your selected Vault.
 
+**2. Email Alerts (Optional)**
 
-1. On-Page Alerts (Always Active)
+Enable email alerts and bind your email address to receive notifications based on your Vault’s configured risk lines. You can manage this feature through the bell icon in the top-right corner.
 
-Risk warnings will automatically appear at the top of the page based on your Vault’s Collateral Ratio:
+The **Alert Rules** panel lists the minimum collateral ratio and two risk lines for each Vault type:
 
-* **High Risk Alert:** Your Vault’s Collateral Ratio is above the liquidation threshold by **more than 0 and up to 5 percentage points** (0 < Δ ≤ 5).
-* **Moderate Risk Alert:** Your Vault’s Collateral Ratio is above the liquidation threshold by **more than 5 and up to 10 percentage points** (5 < Δ ≤ 10).
-* A difference of exactly **5 percentage points is High Risk**; exactly **10 percentage points is Moderate Risk**. A difference of 0 or less means the liquidation threshold has been reached or breached (pending liquidation), not a safe position. A difference above 10 percentage points falls outside these two alert bands.
+| Vault Type | Min. Collateral Ratio | Risk Line 1 | Risk Line 2 |
+| ---------- | --------------------: | ----------: | ----------: |
+| TRX-A      |                  120% |        125% |        130% |
+| TRX-B      |                  117% |        122% |        127% |
+| TRX-C      |                  130% |        135% |        140% |
+| sTRX-A     |                  130% |        135% |        140% |
+| USDT-A     |                  105% |        106% |        107% |
+| WBTC-A     |                  150% |        155% |        160% |
+| WBTC-B     |                  130% |        135% |        140% |
 
-No setup needed—alerts are always active and update in real time to keep you informed.<br>
+These values are collateral ratios, not relative percentage changes. For example, USDT-A’s risk lines are **1 and 2 percentage points** above its minimum collateral ratio, while TRX-A’s are **5 and 10 percentage points** above its minimum collateral ratio.
 
-2\. Email Alerts (Manually Toggle On/Off)
+Parameters may change. Check the **Alert Rules** panel in the application for the current values.
 
-* When enabled, the system will send an alert email whenever a risky position is detected.\
-  Perfect for users who are not always on the page—ensuring you receive important updates anytime, anywhere.
-* You can manage this feature anytime through the bell icon in the top right corner.
-* **High Risk Alert:** Your Vault’s Collateral Ratio is above the liquidation threshold by **more than 0 and up to 5 percentage points** (0 < Δ ≤ 5).
-* **Moderate Risk Alert:** Your Vault’s Collateral Ratio is above the liquidation threshold by **more than 5 and up to 10 percentage points** (5 < Δ ≤ 10).
-* A difference of exactly **5 percentage points is High Risk**; exactly **10 percentage points is Moderate Risk**. A difference of 0 or less means the liquidation threshold has been reached or breached (pending liquidation), not a safe position. A difference above 10 percentage points falls outside these two alert bands.
+**When are emails sent?**
+
+To limit repeated notifications, emails are sent under the following circumstances:
+
+* When a Vault enters a risk zone.
+* When a Vault has remained in a risk zone for more than 24 hours.
+
+Email alerts do not replace monitoring your position. If your collateral ratio approaches the minimum collateral ratio, consider adding collateral or repaying USDD to reduce liquidation risk.
