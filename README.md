@@ -10,6 +10,7 @@ USDD 对外文档源码，通过 GitBook 发布到 [docs.usdd.io](https://docs.u
 - [合约地址](usdd/en/introduction/collateral-asset-contract-addresses.md)按主网列出合约。Ethereum 抵押合约列表包含 wstETH-A 和 wstETH-B 各自的 GemJoin 地址。
 - `usdd/en/user-guide/`：Vault 抵押与铸币、偿还与提取、清算与拍卖、PSM 兑换及 Savings 操作。各功能和参数以对应网络指南及当前应用为准。
 - `usdd/en/developers/`：合约接口、部署地址、预言机和[公开 API](usdd/en/developers/usdd-public-api.md)。TRON 的当前 APY 快照使用配置利率，历史序列使用在 JustLend 存入 USDD 获得的 USDD 和 TRX 奖励利率。Ethereum 和 BNB Chain 使用各自的 USDD Savings APY。`earnTvl` 只统计 USDD Savings 的存款。
+- [Vat](usdd/en/developers/core-contracts/vat.md) 记录债务与抵押品价格，[Jug](usdd/en/developers/core-contracts/jug.md) 计提稳定费，[Spot](usdd/en/developers/core-contracts/spot.md) 更新经风险调整的抵押品价格。各仓型的邮件预警线见[风险提醒](usdd/en/user-guide/risk-alert.md)。
 - `usdd/en/legals/`、`security/`：用户条款、隐私政策、安全说明和审计资料。
 - `usdd/en/.gitbook/assets/`：页面截图和审计附件；正文与附件共同构成发布内容。
 

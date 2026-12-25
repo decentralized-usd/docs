@@ -21,7 +21,12 @@ The core accounting contract of the protocol, VAT tracks system-wide balances, i
 * `grab(ilk, u, v, w, dink, dart)`\
   Executes adjustments on collateral and debt during liquidation.
 * `fold(ilk, u, rate)`\
-  Increase the `Ilk.rate` with rate, and hence the debt balances of all Vaults collateralized with the specified Ilk are updated implicitly.
-* `file(what, data) / file(ilk, what, data)`\
-  Sets or updates system-wide parameters like debt ceilings, stability fees, or collateralization thresholds.
-  * Example Use: Setting a collateral type’s maximum mintable USDD.
+  Adds the signed change `rate` to the debt multiplier for `ilk`. This adjusts the debt of all Vaults of that type, total system debt, and the internal USDD balance of `u`. [`Jug.drip`](jug.md) calls `Vat.fold` with the Vow as `u` to accrue stability fees.
+* `file(what, data)` / `file(ilk, what, data)`\
+  On the [TRON, Ethereum, and BNB Chain mainnets](../deployment-addresses.md), authorized callers can set only the following case-sensitive parameters.
+  * `file("Line", data)` sets the global debt ceiling in `rad`.
+  * `file(ilk, "line", data)` sets the debt ceiling for one collateral type in `rad`.
+  * `file(ilk, "dust", data)` sets the minimum nonzero debt per Vault of that type in `rad`.
+  * `file(ilk, "spot", data)` sets the safety-adjusted collateral price in `ray`.
+
+`Vat.file` rejects `base`, `duty`, and `mat`. [`Jug.file`](jug.md) sets the stability fee parameters `base` and `duty`. [`Spot.file`](spot.md) sets the liquidation ratio `mat`, which `Spot.poke` uses to calculate the `spot` value it writes to Vat.

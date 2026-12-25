@@ -23,13 +23,25 @@ When a Vault's Collateralization Ratio falls below the Min. Collateral Ratio, it
    2. Liquidation Incentive (Constant): A fixed reward for successfully liquidating a Vault.
    3. **Transaction Fee:** The estimated network fee, expressed in USDD for this calculation. If the fee is shown in TRX, convert it first: **Estimated Fee (USDD) = Estimated Fee (TRX) × TRX Price (USDD per TRX)**. Use the TRX/USDD price at the time of estimation. Do not subtract a TRX amount directly from a USDD reward. Actual fees and net profit may differ from the estimate.
 
-       <figure><img src="../.gitbook/assets/17.png" alt=""><figcaption></figcaption></figure>
-4. Choose Reward Address:
+       <figure><img src="../.gitbook/assets/liquidation-71-3.png" alt=""><figcaption></figcaption></figure>
+
+4. **Choose Reward Address**
 
    Select the address whose Auction Account will receive the liquidation reward. By default, this is your connected wallet address; you may specify another TRON address you control. The reward is credited to that address’s Auction Account, not directly to its wallet token balance.
-5. Withdraw Rewards：
+
+   <figure><img src="../.gitbook/assets/liquidation-71-4.png" alt=""><figcaption></figcaption></figure>
+
+5. **Initiate Liquidation**
+
+   Click **Liquidate** and confirm the transaction in your wallet. Once the transaction is successfully confirmed on-chain, the liquidation reward will be credited to the selected address’s Auction Account.
+
+   <figure><img src="../.gitbook/assets/liquidation-71-5.png" alt=""><figcaption></figcaption></figure>
+
+6. **Withdraw Rewards**
 
    After the liquidation transaction succeeds, connect the wallet for the selected reward address and check its USDD balance in the Auction Account. Use Withdraw to transfer the available USDD to that wallet. Withdrawal is a separate on-chain transaction and requires applicable network fees.
+
+   <figure><img src="../.gitbook/assets/liquidation-71-6.png" alt=""><figcaption></figcaption></figure>
 
 #### Key Benefits
 
